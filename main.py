@@ -1,5 +1,7 @@
 from pathlib import Path
 
+# Keep the submitted line reproducible across runs.
+
 
 def main() -> None:
     Path("/output/entry.txt").write_text(
